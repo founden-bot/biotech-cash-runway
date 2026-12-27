@@ -7,6 +7,7 @@
 - [Who has money only until 2027, and whose next result comes later than that](https://newscience.ac/blog/biotech-cash-runway-2027)
 - [Who speaks when at the J.P. Morgan Healthcare Conference, January 11 to 14, 2027](https://newscience.ac/jpm-healthcare-conference-2027)
 - [Follow your own companies](https://newscience.ac/biotech-watchlist): paste names or tickers and see what each has coming. Free, no account
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV](biotech-cash-runway.csv): the time, the sentence, its day and its source
 
 As of December 27, 2026. "Into 2028" is certain only for January 2028; "through 2028" means to the end of December. 22 companies raised money after their report, and it says so there. A short time is not a sign of failure: companies raise money again and again.
