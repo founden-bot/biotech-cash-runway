@@ -1,6 +1,6 @@
 # Biotech cash runway: until when each company says its money lasts
 
-**259 drug companies say until when they can pay for their work, and 76 of them name a time in 2027 or sooner.** Investors call this the cash runway. Every time here is the company's own, from its quarterly report of October to December 2026. We work out nothing ourselves.
+**258 drug companies say until when they can pay for their work, and 75 of them name a time in 2027 or sooner.** Investors call this the cash runway. Every time here is the company's own, from its quarterly report of October to December 2026. We work out nothing ourselves.
 
 - [Search the list, with each company's own sentence and its next trial result](https://newscience.ac/biotech-cash-runway)
 - [Who has money only until 2027, and whose next result comes later than that](https://newscience.ac/blog/biotech-cash-runway-2027)
@@ -10,7 +10,7 @@
 
 As of December 27, 2026. "Into 2028" is certain only for January 2028; "through 2028" means to the end of December. 22 companies raised money after their report, and it says so there. A short time is not a sign of failure: companies raise money again and again.
 
-## 2027 or sooner: 76 companies
+## 2027 or sooner: 75 companies
 
 - **[Lantern Pharma (LTRN)](https://newscience.ac/biotech-cash-runway#lantern-pharma)**: less than 12 months, [said on November 19, 2026](https://www.biospace.com/press-releases/lantern-pharma-reports-third-quarter-2026-financial-results-and-provides-business-updates).
 - **[Medicenna Therapeutics](https://newscience.ac/biotech-cash-runway#medicenna-therapeutics)**: less than 12 months, [said on November 17, 2026](https://www.biospace.com/press-releases/medicenna-therapeutics-reports-second-quarter-fiscal-2027-financial-results-and-provides-corporate-update).
@@ -20,7 +20,6 @@ As of December 27, 2026. "Into 2028" is certain only for January 2028; "through 
 - **[Aligos Therapeutics (ALGS)](https://newscience.ac/biotech-cash-runway#aligos-therapeutics)**: into the first quarter of 2027, [said on November 6, 2026](https://www.biospace.com/press-releases/aligos-therapeutics-reports-recent-business-progress-and-third-quarter-2026-financial-results).
 - **[BioCardia](https://newscience.ac/biotech-cash-runway#biocardia)**: into 2027, [said on November 13, 2026](https://www.biospace.com/press-releases/biocardia-reports-third-quarter-2026-business-highlights-and-financial-results).
 - **[Curis (CRIS)](https://newscience.ac/biotech-cash-runway#curis)**: into the first quarter of 2027, [said on November 13, 2026](https://www.biospace.com/press-releases/curis-provides-third-quarter-2026-business-update).
-- **[Dermata Therapeutics (DRMA)](https://newscience.ac/biotech-cash-runway#dermata-therapeutics)**: into the first quarter of 2027, [said on November 11, 2026](https://www.biospace.com/press-releases/dermata-therapeutics-provides-corporate-update-and-reports-financial-results-for-the-third-quarter-2026).
 - **[Genelux (GNLX)](https://newscience.ac/biotech-cash-runway#genelux)**: into the first quarter of 2027, [said on November 17, 2026](https://www.biospace.com/press-releases/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates).
 - **[Kodiak Sciences (KOD)](https://newscience.ac/biotech-cash-runway#kodiak-sciences)**: into 2027, [said on November 13, 2026](https://www.biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results). Sold new shares for $504 million on [December 21, 2026](https://www.biospace.com/press-releases/kodiak-sciences-announces-closing-of-504-million-public-offering-of-common-stock-and-full-exercise-of-underwriters-option-to-purchase-additional-shares), after that.
 - **[Longeveron (LGVN)](https://newscience.ac/biotech-cash-runway#longeveron)**: into the first quarter of 2027, [said on November 13, 2026](https://www.biospace.com/press-releases/longeveron-announces-2026-third-quarter-financial-results-and-provides-business-update).
