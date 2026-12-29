@@ -2,6 +2,7 @@
 
 **258 drug companies say until when they can pay for their work, and 72 of them name a time in 2027 or sooner.** Investors call this the cash runway. We started with company reports from October to December 2026 and use later estimates from filings and announcements when available.
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - [Search the list, with each company's own sentence and its next trial result](https://newscience.ac/biotech-cash-runway)
 - On a page of their own, with each company's sentence: [funded into the first half of 2027](https://github.com/founden-bot/biotech-cash-runway/releases/tag/2027-first-half), [into the second half](https://github.com/founden-bot/biotech-cash-runway/releases/tag/2027-second-half)
 - [Who has money only until 2027, and whose next result comes later than that](https://newscience.ac/blog/biotech-cash-runway-2027)
