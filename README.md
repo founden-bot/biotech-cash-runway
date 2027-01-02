@@ -2,7 +2,6 @@
 
 **258 drug companies say until when they can pay for their work, and 72 of them name a time in 2027 or sooner.** Investors call this the cash runway. We started with company reports from October to December 2026 and use later estimates from filings and announcements when available.
 
-- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - [Search the list, with each company's own sentence and its next trial result](https://newscience.ac/biotech-cash-runway)
 - On a page of their own, with each company's sentence: [funded into the first half of 2027](https://github.com/founden-bot/biotech-cash-runway/releases/tag/2027-first-half), [into the second half](https://github.com/founden-bot/biotech-cash-runway/releases/tag/2027-second-half)
 - [Who has money only until 2027, and whose next result comes later than that](https://newscience.ac/blog/biotech-cash-runway-2027)
@@ -11,7 +10,7 @@
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV](biotech-cash-runway.csv): the time, the sentence, its day and its source
 
-As of December 28, 2026. "Into 2028" is certain only for January 2028; "through 2028" means to the end of December. 23 companies announced financing after their estimate. We distinguish announced terms from completed transactions. A short time is not a sign of failure: companies raise money again and again.
+As of January 2, 2027. "Into 2028" is certain only for January 2028; "through 2028" means to the end of December. 23 companies announced financing after their estimate. We distinguish announced terms from completed transactions. A short time is not a sign of failure: companies raise money again and again.
 
 ## 2027 or sooner: 72 companies
 
@@ -33,7 +32,7 @@ As of December 28, 2026. "Into 2028" is certain only for January 2028; "through 
 - **[Citius Oncology (CTOR)](https://newscience.ac/biotech-cash-runway#citius-oncology)**: through March 2027, [said on December 24, 2026](https://www.biospace.com/press-releases/citius-oncology-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update).
 - **[Citius Pharmaceuticals (CTXR)](https://newscience.ac/biotech-cash-runway#citius-pharmaceuticals)**: through March 2027, [said on December 23, 2026](https://www.biospace.com/press-releases/citius-pharmaceuticals-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update).
 - **[Dogwood Therapeutics (DWTX)](https://newscience.ac/biotech-cash-runway#dogwood-therapeutics)**: through the first quarter of 2027, [said on November 5, 2026](https://www.biospace.com/press-releases/dogwood-therapeutics-announces-third-quarter-2026-financial-results).
-- **[Seres Therapeutics (MCRB)](https://newscience.ac/biotech-cash-runway#seres-therapeutics)**: through the first quarter of 2027, [said on November 4, 2026](https://www.biospace.com/press-releases/seres-therapeutics-reports-third-quarter-2026-financial-results-and-announces-plans-for-advancing-development-of-ser-155-to-prevent-immune-checkpoint-inhibitor-related-enterocolitis-irec).
+- **[Seres Therapeutics (MCRB)](https://newscience.ac/biotech-cash-runway#seres-therapeutics)**: through the first quarter of 2027, [said on December 30, 2026](https://www.biospace.com/press-releases/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value).
 - **[AEON Biopharma (AEON)](https://newscience.ac/biotech-cash-runway#aeon-biopharma)**: into the second quarter of 2027, [said on November 17, 2026](https://www.biospace.com/press-releases/aeon-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update).
 - **[Biomea Fusion (BMEA)](https://newscience.ac/biotech-cash-runway#biomea-fusion)**: into the second quarter of 2027, [said on November 11, 2026](https://www.biospace.com/press-releases/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights).
 - **[Cellectar Biosciences (CLRB)](https://newscience.ac/biotech-cash-runway#cellectar-biosciences)**: into the second quarter of 2027, [said on November 10, 2026](https://www.biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates).
